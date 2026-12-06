@@ -1,16 +1,32 @@
-## Hi there 👋
+# Hi, I'm Albar Syahrurrachman 👋
 
-<!--
-**albar-syahrurrachman/albar-syahrurrachman** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+**Full-Stack & Mobile Developer** based in Ciamis, West Java, Indonesia.
+I build end-to-end systems, from backend APIs to mobile apps, for real business needs.
 
-Here are some ideas to get you started:
+🟢 Open to **freelance projects** and **full-time roles**
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## Tech Stack
+
+![Laravel](https://img.shields.io/badge/Laravel-FF2D20?logo=laravel&logoColor=white)
+![PHP](https://img.shields.io/badge/PHP-777BB4?logo=php&logoColor=white)
+![Node.js](https://img.shields.io/badge/Node.js-339933?logo=nodedotjs&logoColor=white)
+![MySQL](https://img.shields.io/badge/MySQL-4479A1?logo=mysql&logoColor=white)
+![Flutter](https://img.shields.io/badge/Flutter-02569B?logo=flutter&logoColor=white)
+![Kotlin](https://img.shields.io/badge/Kotlin-7F52FF?logo=kotlin&logoColor=white)
+![Next.js](https://img.shields.io/badge/Next.js-000000?logo=nextdotjs&logoColor=white)
+![Tailwind CSS](https://img.shields.io/badge/Tailwind_CSS-06B6D4?logo=tailwindcss&logoColor=white)
+![Git](https://img.shields.io/badge/Git-F05032?logo=git&logoColor=white)
+
+## Featured Projects
+
+| Project | Description | Stack |
+|---|---|---|
+| [Trolia](https://github.com/albar-syahrurrachman/trolia) | Marketplace and delivery system for gas and drinking water | Laravel, Flutter |
+| [Koperasi GAS](https://github.com/albar-syahrurrachman/Koperasi-GAS) | Digital savings and loan app for cooperative member transactions | PHP, Flutter |
+| [Portfolio](https://github.com/albar-syahrurrachman/Portofolio) | My personal website, bilingual (ID/EN) with dark mode | Next.js, Tailwind CSS |
+
+## Get in Touch
+
+[Portfolio](https://albar-portofolio.netlify.app) · [LinkedIn](https://www.linkedin.com/in/albar-syahrurrachman-3a4474454) · [Email](mailto:albars2020@gmail.com)
+
+🇮🇩 *Terbuka untuk proyek freelance dan posisi full-time. Silakan hubungi saya lewat portofolio atau LinkedIn.*
