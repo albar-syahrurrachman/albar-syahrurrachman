@@ -11,6 +11,7 @@ I build end-to-end systems, from backend APIs to mobile apps, for real business 
 ![PHP](https://img.shields.io/badge/PHP-777BB4?logo=php&logoColor=white)
 ![Node.js](https://img.shields.io/badge/Node.js-339933?logo=nodedotjs&logoColor=white)
 ![MySQL](https://img.shields.io/badge/MySQL-4479A1?logo=mysql&logoColor=white)
+![Supabase](https://img.shields.io/badge/Supabase-3FCF8E?logo=supabase&logoColor=white)
 ![Flutter](https://img.shields.io/badge/Flutter-02569B?logo=flutter&logoColor=white)
 ![Kotlin](https://img.shields.io/badge/Kotlin-7F52FF?logo=kotlin&logoColor=white)
 ![Next.js](https://img.shields.io/badge/Next.js-000000?logo=nextdotjs&logoColor=white)
@@ -21,12 +22,14 @@ I build end-to-end systems, from backend APIs to mobile apps, for real business 
 
 | Project | Description | Stack |
 |---|---|---|
-| [Trolia](https://github.com/albar-syahrurrachman/trolia) | Marketplace and delivery system for gas and drinking water | Laravel, Flutter |
-| [Koperasi GAS](https://github.com/albar-syahrurrachman/Koperasi-GAS) | Digital savings and loan app for cooperative member transactions | PHP, Flutter |
+| [Trolia](https://github.com/albar-syahrurrachman/trolia) | Online grocery and marketplace platform | Laravel, Flutter |
+| [Koperasi GAS](https://github.com/albar-syahrurrachman/Koperasi-GAS) | Digital cooperative savings and loan system | PHP, Flutter |
+| [Cukon](https://github.com/albar-syahrurrachman/Cukon) | On-demand barbershop booking platform | Laravel, Reverb, Flutter |
+| [BarFin](https://github.com/albar-syahrurrachman/BarFin) | Personal expense tracking app with web portal | Flutter, Next.js, Supabase |
 | [Portfolio](https://github.com/albar-syahrurrachman/Portofolio) | My personal website, bilingual (ID/EN) with dark mode | Next.js, Tailwind CSS |
 
 ## Get in Touch
 
 [Portfolio](https://albar-portofolio.netlify.app) · [LinkedIn](https://www.linkedin.com/in/albar-syahrurrachman-3a4474454) · [Email](mailto:albars2020@gmail.com)
 
-🇮🇩 *Terbuka untuk proyek freelance dan posisi full-time. Silakan hubungi saya lewat portofolio atau LinkedIn.*
+**Bahasa Indonesia:** *Terbuka untuk proyek freelance dan posisi full-time. Silakan hubungi saya lewat portofolio atau LinkedIn.*
